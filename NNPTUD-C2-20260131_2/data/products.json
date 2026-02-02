@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Laptop HP Pavilion 15",
+    "slug": "laptop-hp-pavilion-15",
+    "price": 15990000,
+    "description": "Laptop HP Pavilion 15 với bộ xử lý Intel Core i5, RAM 8GB, SSD 512GB",
+    "categoryId": 1,
+    "image": "https://example.com/images/hp-pavilion-15.jpg",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "title": "Dell XPS 13",
+    "slug": "dell-xps-13",
+    "price": 25990000,
+    "description": "Laptop Dell XPS 13 siêu nhẹ, màn hình FHD, Core i7, RAM 16GB",
+    "categoryId": 1,
+    "image": "https://example.com/images/dell-xps-13.jpg",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "title": "Chuột Logitech MX Master 3",
+    "slug": "chuot-logitech-mx-master-3",
+    "price": 2990000,
+    "description": "Chuột không dây Logitech MX Master 3 với công nghệ MagSpeed",
+    "categoryId": 2,
+    "image": "https://example.com/images/logitech-mx-master-3.jpg",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "title": "Bàn phím Mechanical Corsair",
+    "slug": "ban-phim-mechanical-corsair",
+    "price": 3990000,
+    "description": "Bàn phím Mechanical Corsair K95 Platinum XT với đèn RGB",
+    "categoryId": 2,
+    "image": "https://example.com/images/corsair-k95.jpg",
+    "inStock": false
+  },
+  {
+    "id": 5,
+    "title": "Monitor LG UltraWide 34",
+    "slug": "monitor-lg-ultrawide-34",
+    "price": 8990000,
+    "description": "Màn hình LG UltraWide 34 inch, độ phân giải 3440x1440",
+    "categoryId": 3,
+    "image": "https://example.com/images/lg-ultrawide-34.jpg",
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "title": "MacBook Pro 16 M3 Max",
+    "slug": "macbook-pro-16-m3-max",
+    "price": 45990000,
+    "description": "MacBook Pro 16 inch với chip M3 Max, 36GB RAM, 1TB SSD",
+    "categoryId": 1,
+    "image": "https://example.com/images/macbook-pro-16.jpg",
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "title": "Webcam Logitech C920 Pro",
+    "slug": "webcam-logitech-c920-pro",
+    "price": 2290000,
+    "description": "Webcam Logitech C920 Pro với video 1080p Full HD",
+    "categoryId": 2,
+    "image": "https://example.com/images/logitech-c920.jpg",
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "title": "ASUS ROG Laptop Gaming",
+    "slug": "asus-rog-gaming-laptop",
+    "price": 35990000,
+    "description": "ASUS ROG Laptop Gaming dengan RTX 4090, Core i9, 32GB RAM",
+    "categoryId": 1,
+    "image": "https://example.com/images/asus-rog.jpg",
+    "inStock": true
+  }
+]
